@@ -311,6 +311,48 @@ public class TissueCompositionTests
         AssertThat(summary.Contains("CELL_LAYOUT_TISSUE_NO_DIVIDED_ROLES")).IsTrue();
     }
 
+    [TestCase]
+    public void FromCellLayout_CountsAdjacentCellsOfSameTypeAsOneBlock()
+    {
+        var mover = CreateCellType("Mover", "flagellum");
+        var defender = CreateCellType("Defender", "pilus");
+        var layout = new IndividualHexLayout<CellTemplate>();
+
+        AddLayoutCell(layout, mover, new Hex(0, 0));
+        AddLayoutCell(layout, mover, new Hex(1, 0));
+        AddLayoutCell(layout, defender, new Hex(0, 1));
+
+        var composition = TissueComposition.FromCellLayout(layout);
+
+        AssertThat(composition.TissueCount).IsEqual(3);
+        AssertThat(composition.CellTypeCount).IsEqual(2);
+        AssertThat(composition.TissueBlockCount).IsEqual(2);
+        AssertThat(composition.HasDivisionOfLabour).IsTrue();
+    }
+
+    [TestCase]
+    public void FromCellLayout_CountsSeparatedCellsAsSeparateBlocks()
+    {
+        var mover = CreateCellType("Mover", "flagellum");
+        var layout = new IndividualHexLayout<CellTemplate>();
+
+        AddLayoutCell(layout, mover, new Hex(0, 0));
+        AddLayoutCell(layout, mover, new Hex(5, 0));
+
+        var composition = TissueComposition.FromCellLayout(layout);
+
+        AssertThat(composition.TissueCount).IsEqual(2);
+        AssertThat(composition.CellTypeCount).IsEqual(1);
+        AssertThat(composition.TissueBlockCount).IsEqual(2);
+        AssertThat(composition.HasDivisionOfLabour).IsFalse();
+    }
+
+    private static void AddLayoutCell(IndividualHexLayout<CellTemplate> layout, CellType type, Hex position)
+    {
+        var cell = new CellTemplate(type, position, 0);
+        layout.AddFast(new HexWithData<CellTemplate>(cell, position, 0), new List<Hex>(), new List<Hex>());
+    }
+
     private static string TestTranslate(string key)
     {
         return key switch

@@ -442,6 +442,14 @@ public partial class CellBodyPlanEditorComponent
         var cells = editedMicrobeCells;
 
         var count = cells.Count;
+
+        if (count == 0)
+        {
+            organismStatisticsPanel.UpdateCellBodyPlanSpecialization(0, 0, 0,
+                Localization.Translate("NONE"), TissueComposition.FromCellLayout(cells));
+            return;
+        }
+
         for (int i = 0; i < count; ++i)
         {
             var cell = cells[i].Data!;
