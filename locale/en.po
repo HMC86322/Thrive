@@ -828,7 +828,7 @@ msgstr ""
 
 msgid "CELL_LAYOUT_TISSUE_FRAGMENTED"
 msgstr ""
-"This body has {0} blocks for {1} cell types. Cells of the same type that touch form one block; scattered blocks make the role layout less clear."
+"This body has {0} blocks for {1} cell types. Only same-type cells that touch receive the adjacency specialization bonus; separated blocks miss it."
 
 msgid "CELL_LAYOUT_TISSUE_NO_DIVIDED_ROLES"
 msgstr "none"
@@ -838,6 +838,11 @@ msgstr ""
 "Tissue summary\n"
 "Blocks: {0} · Cells: {1} · Types: {2}\n"
 "Divided roles: {3}."
+
+msgid "CELL_LAYOUT_TISSUE_SUMMARY_TOOLTIP"
+msgstr ""
+"Blocks group cells of the same type that touch. Only touching cells of the same type receive the adjacency "
+"specialization bonus, which increases their process speed and organelle effectiveness. Separated blocks do not."
 
 msgid "CELL_LAYOUT_IS_BEING_CALCULATED"
 msgstr "Please wait, body layout is being calculated"

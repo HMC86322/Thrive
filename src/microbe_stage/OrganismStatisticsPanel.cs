@@ -258,7 +258,7 @@ public partial class OrganismStatisticsPanel : PanelContainer
 
         tooltip += "\n\n" + tissueSummary;
         tissueSummaryLabel.Text = tissueSummary;
-        tissueSummaryLabel.TooltipText = tissueSummary;
+        tissueSummaryLabel.TooltipText = tissueSummary + "\n\n" + Localization.Translate("CELL_LAYOUT_TISSUE_SUMMARY_TOOLTIP");
 
         specializationValueLabel.TooltipText = tooltip;
         specializationTitleLabel.TooltipText = tooltip;
