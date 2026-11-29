@@ -273,6 +273,55 @@ public class TissueCompositionTests
         AssertThat(split.TissueBlockCount).IsEqual(3);
     }
 
+    [TestCase]
+    public void TissueSummary_ListsBlocksTypesAndDividedRoles()
+    {
+        var mover = CreateCellType("Mover", "flagellum");
+        var defender = CreateCellType("Defender", "pilus");
+        var composition = TissueComposition.FromCellTypes(new List<IReadOnlyCellDefinition> { mover, defender }, 2);
+
+        var summary = TissueSummaryFormatter.Format(composition, TestTranslate);
+
+        AssertThat(summary.Contains("Tissue summary")).IsTrue();
+        AssertThat(summary.Contains("CELL_FUNCTIONAL_ROLE_MOVEMENT")).IsTrue();
+        AssertThat(summary.Contains("CELL_FUNCTIONAL_ROLE_DEFENSE")).IsTrue();
+        AssertThat(summary.Contains("CELL_LAYOUT_TISSUE_FRAGMENTED")).IsFalse();
+    }
+
+    [TestCase]
+    public void TissueSummary_WarnsWhenTissueIsMoreFragmentedThanTypes()
+    {
+        var mover = CreateCellType("Mover", "flagellum");
+        var composition = TissueComposition.FromCellTypes(new List<IReadOnlyCellDefinition> { mover, mover, mover }, 2);
+
+        var summary = TissueSummaryFormatter.Format(composition, TestTranslate);
+
+        AssertThat(summary.Contains("Fragmented")).IsTrue();
+        AssertThat(summary.Contains("CELL_LAYOUT_TISSUE_NO_DIVIDED_ROLES")).IsTrue();
+    }
+
+    [TestCase]
+    public void TissueSummary_ShowsNoDividedRolesForIdenticalCells()
+    {
+        var mover = CreateCellType("Mover", "flagellum");
+        var composition = TissueComposition.FromCellTypes(new List<IReadOnlyCellDefinition> { mover, mover }, 1);
+
+        var summary = TissueSummaryFormatter.Format(composition, TestTranslate);
+
+        AssertThat(summary.Contains("CELL_LAYOUT_TISSUE_NO_DIVIDED_ROLES")).IsTrue();
+    }
+
+    private static string TestTranslate(string key)
+    {
+        return key switch
+        {
+            "CELL_LAYOUT_TISSUE_SUMMARY" =>
+                "Tissue summary\nBlocks: {0} · Cells: {1} · Types: {2}\nDivided roles: {3}.",
+            "CELL_LAYOUT_TISSUE_FRAGMENTED" => "Fragmented: {0} blocks for {1} cell types.",
+            _ => key,
+        };
+    }
+
     private static int Footprint(CellType cellType)
     {
         var hexes = 0;

@@ -462,7 +462,7 @@ public partial class CellBodyPlanEditorComponent
         }
 
         organismStatisticsPanel.UpdateCellBodyPlanSpecialization((float)(totalSpecialization / count), count,
-            maxSpecialization, mostSpecializedCellName);
+            maxSpecialization, mostSpecializedCellName, TissueComposition.FromCellLayout(editedMicrobeCells));
     }
 
     private void UpdateReproductionMethodChoice()

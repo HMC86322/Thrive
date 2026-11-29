@@ -142,6 +142,29 @@ public class TissueComposition
     }
 
     /// <summary>
+    ///   Builds the composition of the cells currently placed in the editor. This is the live layout, so the
+    ///   summary follows edits before the species is confirmed.
+    /// </summary>
+    public static TissueComposition FromCellLayout(IndividualHexLayout<CellTemplate> layout)
+    {
+        var cellTypes = new List<CellType>();
+        var positions = new List<Hex>();
+        var owners = new Dictionary<Hex, int>();
+
+        foreach (var cell in layout)
+        {
+            if (cell.Data is not { CellType: CellType cellType })
+                continue;
+
+            owners[cell.Position] = cellTypes.Count;
+            cellTypes.Add(cellType);
+            positions.Add(cell.Position);
+        }
+
+        return FromCellTypes(cellTypes, CountBlocks(cellTypes, positions, owners));
+    }
+
+    /// <summary>
     ///   Builds the composition of a macroscopic species from its placed metaballs.
     /// </summary>
     public static TissueComposition FromMacroscopic(MacroscopicSpecies species)
