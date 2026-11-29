@@ -3994,9 +3994,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "მტაცებლობის არჩევნის წნევის თავიდან აცილება"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "ნაერთის ღრუბლის წნევა"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr "ნაგლეჯის წნევა"
 

@@ -4139,9 +4139,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr ""
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "Junginių debesys"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr ""
 

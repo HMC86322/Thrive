@@ -4359,9 +4359,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "แพร่กระจายไปยังแพทช์:"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "สารประกอบของเมฆ"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr ""
 

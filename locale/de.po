@@ -4104,9 +4104,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "Vermeide den Selektionsdruck durch Fressfeinde"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "Druck durch Substanzwolken"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr "Druck durch Brocken"
 

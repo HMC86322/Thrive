@@ -4433,9 +4433,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "kölönböző kiválasztódási nyomások miatt, [u]{0}[/u] egy új fajként vált le [u]{1}[/u]-tól/től"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "Vegyületfelhők"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr ""
 

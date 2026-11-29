@@ -4430,9 +4430,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "퍼뜨리기:"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "화합물 구름"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr ""
 

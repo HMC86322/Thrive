@@ -3814,8 +3814,6 @@ msgstr ""
 msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr ""
 
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr ""
 
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr ""

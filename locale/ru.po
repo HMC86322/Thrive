@@ -4103,9 +4103,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "Избегать Давление Хищнического Отбора"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "Давление Облаков Веществ"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr "Давление Фрагментов"
 

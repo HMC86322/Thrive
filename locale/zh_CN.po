@@ -4094,9 +4094,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "避免自然捕食选择的压力"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "化合物云压力"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr "营养物碎块压力"
 

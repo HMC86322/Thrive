@@ -4256,9 +4256,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "Pression de sélection sur l'évitement de la prédation"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "Pression sur les nuages de composés"
-
 #, fuzzy
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr "Pression sur les fragments"

@@ -4443,9 +4443,6 @@ msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr "disvastiĝas al flikĵj:"
 
 #, fuzzy
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr "Kunmetitaj nuboj"
-
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr ""
 

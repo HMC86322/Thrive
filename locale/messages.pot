@@ -5679,10 +5679,6 @@ msgstr ""
 msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
 msgstr ""
 
-#: ../src/auto-evo/selection_pressure/CellDivisionOfLabourPressure.cs:62
-msgid "MICHE_CELL_DIVISION_OF_LABOUR_PRESSURE"
-msgstr ""
-
 #: ../src/auto-evo/selection_pressure/ChunkCompoundPressure.cs:12
 msgid "MICHE_CHUNK_PRESSURE"
 msgstr ""
