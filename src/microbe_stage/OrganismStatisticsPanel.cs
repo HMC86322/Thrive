@@ -137,6 +137,9 @@ public partial class OrganismStatisticsPanel : PanelContainer
     private Label specializationValueLabel = null!;
 
     [Export]
+    private Label tissueSummaryLabel = null!;
+
+    [Export]
     private Label specializationTitleLabel = null!;
 
     [Export]
@@ -244,12 +247,18 @@ public partial class OrganismStatisticsPanel : PanelContainer
     }
 
     public void UpdateCellBodyPlanSpecialization(float averageSpecializationFactor, int cellCount,
-        float maxSpecialization, string mostSpecializedCellName)
+        float maxSpecialization, string mostSpecializedCellName, TissueComposition tissueComposition)
     {
         var bonusStr = CalculateAndShowBonusStr(averageSpecializationFactor);
 
         var tooltip = Localization.Translate("CELL_LAYOUT_AVERAGE_SPECIALIZATION_TOOLTIP").FormatSafe(bonusStr,
             cellCount, Math.Round((maxSpecialization - 1) * 100, 1), mostSpecializedCellName);
+
+        var tissueSummary = TissueSummaryFormatter.Format(tissueComposition, Localization.Translate);
+
+        tooltip += "\n\n" + tissueSummary;
+        tissueSummaryLabel.Text = tissueSummary;
+        tissueSummaryLabel.TooltipText = tissueSummary;
 
         specializationValueLabel.TooltipText = tooltip;
         specializationTitleLabel.TooltipText = tooltip;

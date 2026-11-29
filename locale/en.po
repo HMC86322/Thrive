@@ -794,6 +794,21 @@ msgstr "In this tab you can view the actual full layout that is used for your ce
 msgid "CELL_BODY_MANUAL_LAYOUT_INSTRUCTIONS"
 msgstr "Click on a cell to start moving it. Move cells to positions that you like. All cells must still stay connected and be nearby to where they are meant to be in the structure. Editing organelles may cause overlaps which must also be fixed before the manual layout is valid. Exiting the manual layout mode discards all changes made to it."
 
+msgid "CELL_FUNCTIONAL_ROLE_DEFENSE"
+msgstr "Defense"
+
+msgid "CELL_FUNCTIONAL_ROLE_MOVEMENT"
+msgstr "Movement"
+
+msgid "CELL_FUNCTIONAL_ROLE_PHOTOSYNTHESIS"
+msgstr "Photosynthesis"
+
+msgid "CELL_FUNCTIONAL_ROLE_SENSING"
+msgstr "Sensing"
+
+msgid "CELL_FUNCTIONAL_ROLE_STORAGE"
+msgstr "Storage"
+
 msgid "CELL_IS_CAVITY"
 msgstr "Is Cavity"
 
@@ -810,6 +825,19 @@ msgstr ""
 "The most specialized type is {3} with a bonus of {2}%.\n"
 "To increase this, make the cell types more specialized, add more of the most specialized cell type\n"
 "or place cells of the same type adjacent to each other."
+
+msgid "CELL_LAYOUT_TISSUE_FRAGMENTED"
+msgstr ""
+"This body has {0} blocks for {1} cell types. Cells of the same type that touch form one block; scattered blocks make the role layout less clear."
+
+msgid "CELL_LAYOUT_TISSUE_NO_DIVIDED_ROLES"
+msgstr "none"
+
+msgid "CELL_LAYOUT_TISSUE_SUMMARY"
+msgstr ""
+"Tissue summary\n"
+"Blocks: {0} · Cells: {1} · Types: {2}\n"
+"Divided roles: {3}."
 
 msgid "CELL_LAYOUT_IS_BEING_CALCULATED"
 msgstr "Please wait, body layout is being calculated"
